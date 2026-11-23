@@ -1,3 +1,4 @@
+
 print ('Olá, mundo!')
 
 print (48 / 4)
@@ -27,4 +28,8 @@ print('Você nasceu dia', diaNasc, 'do mês de', mesNasc, 'do ano de', anoNasc+'
 numero01 = int(input('Digite o primeiro número da soma: '))
 numero02 = int(input('Digite o segundo número da soma: '))
 
+
+
 print(numero01, '+', numero02, '=', numero01 + numero02)
+# print('A soma entre', numero01, 'e', numero02, 'vale', numero01 + numero02)
+print('A soma entre {} e {} vale {}'.format(numero01, numero02, numero01 + numero02))
